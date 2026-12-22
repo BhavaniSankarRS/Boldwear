@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,800&display=swap" rel="stylesheet">
+    <title>Shopping App</title>
+    <script src="https://kit.fontawesome.com/35c398e458.js"></script>
+    <script
+    src="https://code.jquery.com/jquery-3.4.1.min.js"
+    integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo="
+    crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="index.css"/>
+   
+</head>
+<body>
+    <header>
+        <nav id="topbar">
+            <div id="left-menu">
+                <div id="logo"><a href="index.html"><span>BOLD</span>WEAR</a></div>
+                <a href="#clothing-section">Clothing</a>
+                <a href="#accessory-section">Accessories</a>
+            </div>
+            <div id="search-wrapper">
+                <i class="fas fa-search"></i>
+                <input id="search-box" type="text" name="search" placeholder="Search for Clothing and Accessories"/>
+            </div>
+            <div id="right-menu">
+                <div id="cart-wrapper">
+                    <p id="cart-count">0</p>
+                    <a href="checkout.html"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+                <img src="/assets/avatar.jpg" alt="User  Avatar"/>
+            </div>
+        </nav>
+    </header>
+    <main>    
+
+        <section id="clothing-section" class="homepage-section">
+            <h3 class="section-heading">Clothing</h3>
+
+            <div id="clothing-grid" class="product-grid">
+                <div class="product-item">
+                    <img src="/assets/clothing1.jpg" alt="Clothing Item 1" />
+                    <h4>T-Shirt</h4>
+                    <p>$19.99</p>
+                </div>
+                <div class="product-item">
+                    <img src="/assets/clothing2.jpg" alt="Clothing Item 2" />
+                    <h4>Jeans</h4>
+                    <p>$39.99</p>
+                </div>
+                <div class="product-item">
+                    <img src="/assets/clothing3.jpg" alt="Clothing Item 3" />
+                    <h4>Jacket</h4>
+                    <p>$59.99</p>
+                </div>
+                <div class="product-item">
+                    <img src="/assets/clothing4.jpg" alt="Clothing Item 4" />
+                    <h4>Shorts</h4>
+                    <p>$29.99</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="accessory-section" class="homepage-section">
+            <h3 class="section-heading">Accessories for Men</h3>
+
+            <div id="accessory-grid" class="product-grid">
+                <div class="product-item">
+                    <img src="/assets/accessory1.jpg" alt="Accessory Item 1" />
+                    <h4>Watch</h4>
+                    <p>$89.99</p>
+                </div>
+                <div class="product-item">
+                    <img src="/assets/accessory2.jpg" alt="Accessory Item 2" />
+                    <h4>Wallet</h4>
+                    <p>$49.99</p>
+                </div>
+                <div class="product-item">
+                    <img src="/assets/accessory3.jpg" alt="Accessory Item 3" />
+                    <h4>Sunglasses</h4>
+                    <p>$29.99</p>
+                </div>
+                <div class="product-item">
+                    <img src="/assets/accessory4.jpg" alt="Accessory Item 4" />
+                    <h4>Belt</h4>
+                    <p>$24.99</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <p class="footer-heading">Online Store</p>
+            <a href="/" class="footer-link">Home</a>
+            <a href="#clothing-section" class="footer-link">Clothing</a>
+            <a href="#accessory-section" class="footer-link">Accessories</a>
+        </div>
+        <div>
+            <p class="footer-heading">About Us</p>
+            <a href="#" class="footer-link">Contact Us</a>
+            <a href="#" class="footer-link">FAQ</a>
+        </div>
+        <div>
+            <p class="footer-heading">Social Media</p>
+            <a href="#" class="footer-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer-link"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
